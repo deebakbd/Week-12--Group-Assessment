@@ -1,0 +1,1 @@
+"""Group progress assessment package."""

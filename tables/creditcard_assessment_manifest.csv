@@ -1,0 +1,14 @@
+category,path,size_bytes
+Data,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\data\processed\creditcard.csv,150689159
+Table,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\tables\creditcard_column_profile.csv,846
+Table,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\tables\creditcard_classifier_results.csv,976
+Table,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\tables\creditcard_classifier_details.json,564
+Figure,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\figures\creditcard_profile.png,41990
+Figure,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\figures\creditcard_classifier_roc.png,67940
+Report,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\reports\creditcard_broad_analysis.md,1552
+Report,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\reports\creditcard_classifier_evaluation.md,2276
+Table,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\tables\creditcard_baseline_comparison.csv,1584
+Figure,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\figures\creditcard_baseline_metrics.png,57773
+Figure,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\figures\creditcard_baseline_error_tradeoff.png,88336
+Figure,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\figures\creditcard_baseline_pr_auc_delta.png,48940
+Report,C:\Users\mfch5.UNN\Documents\GroupProgressAssessment\reports\creditcard_comparative_analysis.md,3909

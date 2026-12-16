@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "train_rows": 227845,
+  "test_rows": 56962,
+  "test_fraud_cases": 98,
+  "threshold": 0.5,
+  "confusion_matrices": {
+    "Logistic Regression": [
+      55478,
+      1386,
+      8,
+      90
+    ],
+    "Random Forest": [
+      56861,
+      3,
+      25,
+      73
+    ],
+    "Extra Trees": [
+      56860,
+      4,
+      19,
+      79
+    ],
+    "Hist Gradient Boosting": [
+      56653,
+      211,
+      10,
+      88
+    ],
+    "Linear Discriminant Analysis": [
+      56847,
+      17,
+      19,
+      79
+    ]
+  }
+}
